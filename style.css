@@ -1,0 +1,93 @@
+
+
+header{
+    color: rgb(31, 31, 31);
+    text-shadow: 5px;
+    font-style: oblique;
+    height: 250px;
+    background-image: url(Design2.png);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+nav {
+    text-emphasis-color: rgb(255, 255, 255);
+    background-color: rgb(49, 49, 49);
+    display: flex;
+}
+nav a{
+    color: azure;
+    padding: 15px;
+}
+
+nav a:hover { 
+    background-color: rgb(136, 136, 136);
+}
+
+.right {
+    margin-left: auto;
+}
+
+main {
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+}
+
+.sidebar {
+ width: 25%;
+ background-color: rgb(61, 61, 61);
+ color: rgba(226, 226, 226, 0.719);
+ padding: 15px;
+ border-radius: 1%;
+ 
+}
+
+.profile-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 10%;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 15px;
+}
+
+.content {
+    width: 75%;
+    padding: 15px;
+    font-style: oblique;
+    color: rgba(226, 226, 226, 0.719);
+    background-color: rgba(0, 0, 0, 0.6); 
+    border-radius: 6px;  
+}
+
+.Sample {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    display: inline-block;
+    margin: 10px;
+    border-radius: 10%;
+    
+}
+
+footer {
+    background-color:  rgb(61, 61, 61);
+    color:  rgb(235, 235, 235);
+    text-align: center;
+    padding: 10px;
+}
+
+footer a {
+    color: inherit;
+    text-decoration: none;
+}
+
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url(design1.png);
+    
+}
